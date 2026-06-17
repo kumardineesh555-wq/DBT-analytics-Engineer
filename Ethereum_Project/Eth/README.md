@@ -4,6 +4,7 @@ Welcome to your new dbt project!
 
 Try running the following commands:
 - dbt run
+- dbt run (-select(s),-m(deprecated), --empty(testing), --fail-fast: to pass all if any one fails it fails all )
 - dbt test
 
 

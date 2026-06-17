@@ -23,6 +23,9 @@ clean-targets:         # directories to be removed by `dbt clean`
   - "dbt_packages"
 
 
+flags:
+  fail-fast: true
+
 # Configuring models
 # Full documentation: https://docs.getdbt.com/docs/configuring-models
 
@@ -31,6 +34,8 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   Eth:
+    + materialized: table
+    + tags: ['eth', 'crypto']
     # Config indicated by + and applies to all files under models/example/
     # example:
     #   +materialized: view

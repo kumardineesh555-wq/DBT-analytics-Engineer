@@ -1,7 +1,7 @@
 select
 date,
 token_address,
-sum(value/1e6) as total_usd_value
+{{ stablecoin_conversion('value') }} as total_usd_value
 
 from {{ source('Eth', 'TOKEN_TRANSFERS')}}
 
