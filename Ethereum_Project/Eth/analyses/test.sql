@@ -1,0 +1,1 @@
+{{ codegen.generate_source(schema_name ='Eth_schema', database_name = 'eth', generate_columns = True) }}

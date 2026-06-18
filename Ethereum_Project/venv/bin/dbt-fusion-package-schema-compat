@@ -1,0 +1,6 @@
+#!/workspaces/DBT-analytics-Engineer/Ethereum_Project/venv/bin/python
+import sys
+from dbt_fusion_package_tools.check_parse_conformance import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
